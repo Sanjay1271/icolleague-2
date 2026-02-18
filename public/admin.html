@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Admin Dashboard</h2>
+
+<div class="card">
+    <h3>Total Users</h3>
+    <p id="totalUsers">0</p>
+</div>
+
+<div class="card">
+    <h3>Total Chats</h3>
+    <p id="totalChats">0</p>
+</div>
+
+<h3>Knowledge Base</h3>
+<input type="text" id="question" placeholder="Question">
+<input type="text" id="answer" placeholder="Answer">
+<button onclick="addKnowledge()">Add</button>
+
+<h3>User List</h3>
+<ul id="userList"></ul>
+
+<button onclick="logout()">Logout</button>
+
+<script src="script.js"></script>
+</body>
+</html>
